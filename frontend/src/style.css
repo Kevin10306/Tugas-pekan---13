@@ -1,0 +1,8 @@
+body { margin: 0; background: #eef3f1; color: #17322c; font: 16px/1.5 'Trebuchet MS', sans-serif; }
+main { max-width: 34rem; margin: auto; padding: 2rem 1rem; }
+header { display: flex; justify-content: space-between; align-items: center; }
+input, textarea, select { display: block; box-sizing: border-box; width: 100%; margin-bottom: .6rem; padding: .7rem; font: inherit; border: 1px solid #8aa59d; border-radius: 4px; }
+button { font: inherit; margin-right: .5rem; padding: .5rem 1rem; border: 1px solid #17624f; border-radius: 4px; background: #17624f; color: white; cursor: pointer; }
+button.alt { background: transparent; color: #17624f; }
+article { background: #fff8b8; padding: 1rem; margin-top: 1rem; box-shadow: 3px 3px 0 #c9d6d1; }
+article p { white-space: pre-wrap; overflow-wrap: anywhere; }
