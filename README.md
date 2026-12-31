@@ -2,9 +2,11 @@
 
 ## Menjalankan
 1. `docker compose up -d` (atau pakai PostgreSQL lokal, sesuaikan DATABASE_URL)
-2. `cd backend && cp .env.example .env && npm install && npm start`
+2. `cd backend && cp .env.example .env && npm install && npm run build && npm run start:prod`
 3. Terminal lain: `cd frontend && npm install && npm run dev`, buka http://localhost:5173
 
+
+Skema database dibuat lewat migrasi. Jika database lokal lama dibuat dengan `synchronize`, hapus dulu (`docker compose down -v`, data hilang).
 
 ## Fitur AI
 Isi `GROQ_API_KEY` di `backend/.env`. `POST /ai/draft-note` (perlu login, maks 5 per menit) mengubah teks bebas menjadi draf judul, isi, dan kategori. Draf baru tersimpan setelah pengguna menekan tombol simpan.

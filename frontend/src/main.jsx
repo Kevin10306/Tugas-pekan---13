@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './style.css';
 
-const API = 'http://localhost:3000';
+// Diisi saat build lewat VITE_API_URL; nilai cadangan hanya untuk pengembangan lokal
+const API = import.meta.env.VITE_API_URL || 'http://localhost:3000';
 const empty = { title: '', content: '', category: 'lainnya' };
 const CATEGORIES = ['kuliah', 'kerja', 'pribadi', 'belanja', 'lainnya'];
 
